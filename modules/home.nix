@@ -72,6 +72,13 @@ in
 
          # --- Documents & writing ---
          multimarkdown                # markdown converter
+         # mmdc renders Mermaid diagrams; Linux uses nixpkgs Chromium, while
+         # macOS uses the Google Chrome cask in darwin/configuration.nix.
+         (if isDarwin then mermaid-cli.overrideAttrs (old: {
+           makeWrapperArgs = (old.makeWrapperArgs or []) ++ [
+             "--set-default PUPPETEER_EXECUTABLE_PATH '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'"
+           ];
+         }) else mermaid-cli)
          texlive.combined.scheme-full # complete TeX Live
 
          # --- Development ---
@@ -186,6 +193,7 @@ in
          viber          # (macOS: cask viber)
          karere         # WhatsApp client (GTK)
          vlc            # media player (macOS: cask vlc)
+         stremio-linux-shell # streaming media center; replaces removed Qt5 stremio package (macOS: cask stremio)
          rpi-imager     # Raspberry Pi SD card flasher (macOS: cask raspberry-pi-imager, nixpkgs darwin build uncached)
          gnomecast      # cast video to Chromecast
          nicotine-plus  # Soulseek client

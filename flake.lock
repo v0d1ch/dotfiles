@@ -553,11 +553,11 @@
         "tree-sitter-haskell": "tree-sitter-haskell"
       },
       "locked": {
-        "lastModified": 1794242100,
-        "narHash": "sha256-dhD+Qab89qyBqmFNlDia5pVg97EiYOZffuIdp+i91sM=",
+        "lastModified": 1795453502,
+        "narHash": "sha256-9TgfxsPheiHuHQCT+PmLlA4Wbk1/a6JjsSd9DQe+CiE=",
         "owner": "v0d1ch",
         "repo": "nixvim",
-        "rev": "6c7d26fcc8260b00bebf79be8836c4462a01001c",
+        "rev": "4c0339e02d2d89022b59e3c68ae16ddecbac78d9",
         "type": "github"
       },
       "original": {

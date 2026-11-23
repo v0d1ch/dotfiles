@@ -163,6 +163,7 @@
       "google-chrome"
       "brave-browser"
       "vlc"
+      "stremio"     # streaming media center; auto-updates (Linux: home-manager package)
       "libreoffice"
       "signal"
       "slack"       # desktop app instead of a Brave tab; nixpkgs builds it for darwin too, but the cask self-updates
