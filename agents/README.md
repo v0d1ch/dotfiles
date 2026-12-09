@@ -9,6 +9,9 @@ agents/
   README.md                 this file
   haskell-coder/SKILL.md    production Haskell: modules, GHC errors, tests, cabal and Nix
   dotfiles-expert/SKILL.md  maintains this repository: Nix, nix-darwin, Homebrew, updates
+  rust-coder/SKILL.md      Rust, Cargo, ownership, async, features and tests
+  nix-developer/SKILL.md   Nix flakes, derivations, modules and development shells
+  codex-global.md         global Codex entry point to the Obsidian workflow
 ```
 
 A skill is a folder with a `SKILL.md`: frontmatter with a `name` and a `description` (which
@@ -30,8 +33,10 @@ nothing to install and nothing left running.
 
 ## Setup
 
-The skills reach every client through Skillz only. Don't also link them into a client's own skill
-folder (`~/.claude/skills`, `~/.codex/skills`): the client would then load each skill twice.
+Skillz exposes the skills through MCP. The shared Obsidian workflow also supports reading a
+selected `SKILL.md` directly when the MCP tool is unavailable. Use one loading method per skill
+per task. Do not also link the skills into client skill folders (`~/.claude/skills`,
+`~/.codex/skills`), which would create duplicate discovery paths.
 
 Once per machine and per client. Every skill in this folder comes with the one registration; a
 skill added later needs no new setup, only a client restart.
@@ -80,11 +85,35 @@ Add a stdio server named `skills` with the command `uvx` and the arguments
 
 ## Using a skill
 
-Ask for the task and name the skill, so the client calls it rather than working without it:
+The shared workflow at `~/Sync/obsidian/agent-workflow.md` selects skills from the task and the
+repository's actual files. It reads only the selected skill bodies. Examples:
+
+| Task | Skill |
+| --- | --- |
+| Rust source, Cargo, or compiler errors | `rust-coder` |
+| Haskell source, Cabal, or GHC errors | `haskell-coder` |
+| Flakes, derivations, modules, or dev-shell failures | `nix-developer` |
+| Machine or application configuration in dotfiles | `dotfiles-expert` |
+
+Use multiple skills when the task crosses those boundaries. A working `nix develop` command
+alone does not make a Rust code change a Nix task. Reading notes or editing ordinary prose
+does not require a language skill just because of the repository's name.
+
+For Codex, `~/.codex/AGENTS.md` points to this repository's `agents/codex-global.md`, which
+loads the shared workflow. Codex discovers global guidance before repository instructions;
+`~/code/AGENTS.md` alone is above individual Git roots and is not sufficient for Codex.
+See the [Codex instruction discovery documentation](https://learn.chatgpt.com/docs/agent-configuration/agents-md).
+The global entry point is a local symlink; it does not require a system rebuild. Keep the
+target path valid if this repository moves. Other Codex profiles need the entry point in
+their own `CODEX_HOME`. Restart an already running Codex session to load changed startup rules.
+
+You can still explicitly request a skill:
 
 ```
 use dotfiles-expert to install Raycast
 use haskell-coder to fix the GHC errors in ~/code/hydra
+use rust-coder to fix the Cargo tests in ~/code/semantic-diff
+use nix-developer to debug this flake's development shell
 ```
 
 ## Adding a skill

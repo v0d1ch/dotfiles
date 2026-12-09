@@ -1,13 +1,11 @@
 ---
 name: haskell-coder
 description: >-
-  Senior production-Haskell engineering, the way a strict reviewer on the Cardano node, Hydra, or
-  a trading system would want it. Use this skill whenever the task touches Haskell in any form,
-  even if the user does not say "Haskell": .hs or .cabal files, cabal.project, GHC or cabal errors
-  and warnings, hspec, QuickCheck, hedgehog or tasty tests, fourmolu or hlint, Nix flakes for a
-  Haskell project (nixpkgs haskellPackages or haskell.nix), and anything Cardano, Plutus, Plinth,
-  CHaP, cardano-api, cardano-ledger, or Hydra. Covers writing modules, refactoring, fixing type
-  errors, writing tests, code review, explaining types, and packaging.
+  Implement, debug, review, and test production Haskell. Use for .hs and .cabal
+  changes, GHC and cabal errors, Haskell tests, and Nix packaging that changes a
+  Haskell build. Includes Haskell-based Cardano, Plutus, and Hydra work. Do not
+  select it for Rust-only, general Nix, or unrelated documentation tasks merely
+  because the repository belongs to the Cardano or Hydra ecosystem.
 ---
 
 # haskell-coder
