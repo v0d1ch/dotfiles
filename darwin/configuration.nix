@@ -173,6 +173,7 @@
       "orcaslicer"
       "yubico-authenticator"
       "keepingyouawake" # menu bar toggle to prevent display sleep (caffeinate wrapper)
+      "reminders-menubar" # Apple Reminders in the menu bar; upstream cask supports self-updates
       "vorssaint"   # menu bar toolkit: keep-awake, system monitor, volume mixer (arm64, macOS >= 14)
       "mstystudio"  # Msty Studio: chat GUI for local (ollama) and online models; the older "msty" cask is discontinued
       "docker-desktop" # Docker engine + CLI for macOS (the docker-compose CLI comes from modules/home.nix); the old "docker" cask name is an alias

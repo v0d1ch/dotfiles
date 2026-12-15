@@ -61,6 +61,11 @@ macOS notes:
   when bash runs (point ghostty at bash or `chsh` if you want it as login
   shell).
 - `docker-compose` is installed but needs an engine: Docker Desktop or colima.
+- Reminders MenuBar is installed through Homebrew. After rebuilding, open
+  **Reminders MenuBar** from Applications and allow access to Reminders.
+  In its settings, enable launch at login and show the next upcoming reminder
+  in the menu bar. Set due dates and times in Apple Reminders for notifications,
+  and allow Reminders notifications in macOS System Settings.
 
 ## Architecture
 
