@@ -163,6 +163,7 @@
       "google-chrome"
       "brave-browser"
       "vlc"
+      "capcut"      # video editor with text-to-speech voiceovers and clip speed controls; not in nixpkgs
       "stremio"     # streaming media center; auto-updates (Linux: home-manager package)
       "libreoffice"
       "signal"

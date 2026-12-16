@@ -61,6 +61,8 @@ macOS notes:
   when bash runs (point ghostty at bash or `chsh` if you want it as login
   shell).
 - `docker-compose` is installed but needs an engine: Docker Desktop or colima.
+- CapCut is installed through Homebrew for video editing, clip speed changes,
+  and text-to-speech voiceovers. Some voices and features require CapCut Pro.
 - Reminders MenuBar is installed through Homebrew. After rebuilding, open
   **Reminders MenuBar** from Applications and allow access to Reminders.
   In its settings, enable launch at login and show the next upcoming reminder
