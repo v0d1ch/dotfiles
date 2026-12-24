@@ -316,6 +316,22 @@
         "type": "github"
       }
     },
+    "ninety-nine": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1781229584,
+        "narHash": "sha256-iilpiG81kHIv7Y0qvPzZOanNA0lsPotlB18cvtmTy0o=",
+        "owner": "ThePrimeagen",
+        "repo": "99",
+        "rev": "c17422457027c913c76c75a921fca1e623d2678e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ThePrimeagen",
+        "repo": "99",
+        "type": "github"
+      }
+    },
     "nix-darwin": {
       "inputs": {
         "nixpkgs": [
@@ -548,16 +564,17 @@
         "ctrlsf": "ctrlsf",
         "flake-parts": "flake-parts_3",
         "neogit": "neogit",
+        "ninety-nine": "ninety-nine",
         "nixpkgs": "nixpkgs_7",
         "nixvim": "nixvim_2",
         "tree-sitter-haskell": "tree-sitter-haskell"
       },
       "locked": {
-        "lastModified": 1797104789,
-        "narHash": "sha256-O07vhZOQ+JC30ER3XtA56fke6B90wU1QojvO+Mse4mU=",
+        "lastModified": 1798096977,
+        "narHash": "sha256-rx5brHenQaGuPQdgYODmtC21eU9sIKNDrbcqYH9gzKw=",
         "owner": "v0d1ch",
         "repo": "nixvim",
-        "rev": "21ace6314635b447ba7cc9f2e8540a0d39c77f3b",
+        "rev": "264bea513336d4d5e64394a4edfbfec50986e8e4",
         "type": "github"
       },
       "original": {
